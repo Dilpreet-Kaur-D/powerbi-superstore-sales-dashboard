@@ -8,7 +8,7 @@ This project demonstrates my understanding of Power BI, data visualization, dash
 
 ## Dashboard Preview
 
-![Dashboard](Dashboard.png.png)
+![Dashboard](Dashboard1.png.png)
 
 ---
 
