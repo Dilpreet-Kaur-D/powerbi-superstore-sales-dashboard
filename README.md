@@ -92,3 +92,4 @@ This project demonstrates my understanding of Power BI, data visualization, dash
 **Dilpreet Kaur**
 
 Connect with me on LinkedIn.
+in/dilpreet-kaur-7051b1287
